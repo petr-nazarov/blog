@@ -298,7 +298,7 @@ There's also `linux-ssh`, a hardening role I'll call out specifically. It makes 
 
 ## Secrets in a public repo, with SOPS
 
-Here's a trick I'm fond of. My infrastructure repo is [public](https://github.com/petr-nazarov/infrastructure) on GitHub, and it contains my Cloudflare API tokens, root passwords, the lot. Why isn't that a disaster?
+Here's a trick I'm fond of. My infrastructure repo is [public](https://github.com/petr-nazarov/infrastructure-archive) on GitHub, and it contains my Cloudflare API tokens, root passwords, the lot. Why isn't that a disaster?
 
 [SOPS](https://github.com/getsops/sops) — Secrets OPerationS. It encrypts the *values* in your config while leaving the structure readable: keys, layout, comments all stay in the clear. Open my `vars/docker_swarm.sops.yml` on GitHub and you'll see every variable name — `cloudflare_api_token`, internal IPs, root passwords — but each value is ciphertext. Edit the file locally and SOPS quietly decrypts it into your editor:
 

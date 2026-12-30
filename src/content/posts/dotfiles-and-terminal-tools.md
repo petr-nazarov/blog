@@ -7,7 +7,7 @@ tags: ["terminal", "dotfiles", "linux", "devops", "cli-tools"]
 
 
 This is a summary of a talk about dotfiles and terminal tools.
-You can see examples in my [dotfiles](https://github.com/petr-nazarov/dotfiles) and [infrastructure](https://github.com/petr-nazarov/infrastructure).
+You can see examples in my [dotfiles](https://github.com/petr-nazarov/dotfiles-archive) and [infrastructure](https://github.com/petr-nazarov/infrastructure-archive).
 
 ## Modern Drop-in Replacements for Classic Unix Tools
 

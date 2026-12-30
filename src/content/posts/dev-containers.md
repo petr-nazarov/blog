@@ -21,7 +21,7 @@ The spec started at Microsoft, built for VS Code, and was later published as the
 
 ## The setup, end to end
 
-Here's the whole flow for a brand-new project. I keep my dev container base in [my dotfiles repo](https://github.com/petr-nazarov/dotfiles), which is public, so feel free to steal any of it.
+Here's the whole flow for a brand-new project. I keep my dev container base in [my dotfiles repo](https://github.com/petr-nazarov/dotfiles-archive), which is public, so feel free to steal any of it.
 
 ### 1. Copy the base in with degit
 
@@ -29,7 +29,7 @@ Here's the whole flow for a brand-new project. I keep my dev container base in [
 
 ```bash
 git init
-npx degit petr-nazarov/dotfiles/.devcontainer/base .devcontainer/base
+npx degit petr-nazarov/dotfiles-archive/.devcontainer/base .devcontainer/base
 ```
 
 Now you have a `.devcontainer/base/` folder in your project. Note the structure — everything lives under `base/`, and anything *outside* `base/` is yours. That split matters: when I ship an update to the base, you can re-run degit to pull it in without clobbering your own project-specific tweaks.
